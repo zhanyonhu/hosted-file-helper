@@ -1,0 +1,74 @@
+{
+  "extName": {
+    "message": "IFD Hosted File Download Helper"
+  },
+  "extDescription": {
+    "message": "Envoie les téléchargements du navigateur à Internet File Downloader sur votre PC. Requis : https://app.zhi200bbs.com/apps/internetfiledownloader"
+  },
+  "optionsTitle": {
+    "message": "IFD Hosted File Download Helper — settings"
+  },
+  "optionsIntro": {
+    "message": "Lorsque cette option est activée, les téléchargements correspondants sont envoyés à Internet File Downloader sur votre PC."
+  },
+  "labelEnable": {
+    "message": "Intercepter les téléchargements automatiquement"
+  },
+  "hintEnable": {
+    "message": "When enabled, matching browser downloads are cancelled here and handed off to the desktop app."
+  },
+  "introPrivacy": {
+    "message": "Signed-in sites may need cookies and Referer. Defaults are on; turn off only for public links you trust."
+  },
+  "hintSendUa": {
+    "message": "Recommended when the server validates browser identity."
+  },
+  "hintSendCookie": {
+    "message": "Often required for signed-in downloads. Data is sent only to the app on this computer."
+  },
+  "hintSendReferer": {
+    "message": "Helps the site validate the request source."
+  },
+  "ctx_download_link": {
+    "message": "Download with Internet File Downloader"
+  },
+  "ctx_download_media": {
+    "message": "Download media with Internet File Downloader"
+  },
+  "appRequiredNotice": {
+    "message": "Install Internet File Downloader on this computer before using this helper."
+  },
+  "linkAppPage": {
+    "message": "Get Internet File Downloader"
+  },
+  "hintToolbar": {
+    "message": "Tip: click the toolbar icon to toggle interception without opening this page."
+  },
+  "headingPrivacy": {
+    "message": "Forwarded to the app"
+  },
+  "labelSendUa": {
+    "message": "Include User-Agent when sending a download to the app"
+  },
+  "labelSendCookie": {
+    "message": "Include cookies when sending a download to the app"
+  },
+  "labelSendReferer": {
+    "message": "Include Referer when sending a download to the app"
+  },
+  "labelBridgePort": {
+    "message": "Bridge port"
+  },
+  "hintBridgePort": {
+    "message": "Must match the app Browser helper port. Default is 26519."
+  },
+  "btnSave": {
+    "message": "Save"
+  },
+  "statusSaved": {
+    "message": "Saved"
+  },
+  "statusSaveError": {
+    "message": "Could not save settings. Please try again."
+  }
+}

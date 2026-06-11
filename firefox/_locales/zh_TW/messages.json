@@ -1,0 +1,74 @@
+{
+  "extName": {
+    "message": "IFD 線上檔案下載助手"
+  },
+  "extDescription": {
+    "message": "將瀏覽器中的檔案下載轉交給本機 Internet File Downloader。需安裝桌面版：https://app.zhi200bbs.com/apps/internetfiledownloader"
+  },
+  "optionsTitle": {
+    "message": "IFD 線上檔案下載助手 — 設定"
+  },
+  "optionsIntro": {
+    "message": "開啟後，瀏覽器中符合條件的下載將轉交給本機 Internet File Downloader。"
+  },
+  "labelEnable": {
+    "message": "自動攔截瀏覽器下載"
+  },
+  "hintEnable": {
+    "message": "開啟後，符合條件的瀏覽器下載將在此取消，並轉交給桌面版處理。"
+  },
+  "introPrivacy": {
+    "message": "登入態頁面可能需要 Cookie 與 Referer。預設開啟；僅對可信的公開連結可關閉。"
+  },
+  "hintSendUa": {
+    "message": "當伺服器校驗瀏覽器識別時建議開啟。"
+  },
+  "hintSendCookie": {
+    "message": "登入態下載通常需要。資料僅傳送至本機桌面版。"
+  },
+  "hintSendReferer": {
+    "message": "協助網站校驗請求來源。"
+  },
+  "ctx_download_link": {
+    "message": "使用 Internet File Downloader 下載"
+  },
+  "ctx_download_media": {
+    "message": "使用 Internet File Downloader 下載媒體"
+  },
+  "appRequiredNotice": {
+    "message": "使用前請在本機安裝 Internet File Downloader。"
+  },
+  "linkAppPage": {
+    "message": "取得 Internet File Downloader"
+  },
+  "hintToolbar": {
+    "message": "提示：點擊工具列圖示可快速開關攔截，無需開啟本頁。"
+  },
+  "headingPrivacy": {
+    "message": "轉發至桌面版"
+  },
+  "labelSendUa": {
+    "message": "轉發下載時附帶 User-Agent"
+  },
+  "labelSendCookie": {
+    "message": "轉發下載時附帶 Cookie"
+  },
+  "labelSendReferer": {
+    "message": "轉發下載時附帶 Referer"
+  },
+  "labelBridgePort": {
+    "message": "橋接埠"
+  },
+  "hintBridgePort": {
+    "message": "須與桌面版瀏覽器助手埠一致，預設 26519。"
+  },
+  "btnSave": {
+    "message": "儲存"
+  },
+  "statusSaved": {
+    "message": "已儲存"
+  },
+  "statusSaveError": {
+    "message": "儲存失敗，請重試。"
+  }
+}

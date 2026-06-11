@@ -1,0 +1,73 @@
+{
+    "manifest_version":  2,
+    "name":  "__MSG_extName__",
+    "description":  "__MSG_extDescription__",
+    "version":  "1.4.0",
+    "incognito":  "spanning",
+    "default_locale":  "en",
+    "icons":  {
+                  "16":  "icons/ifd-logo-16.png",
+                  "32":  "icons/ifd-logo-32.png",
+                  "48":  "icons/ifd-logo-48.png",
+                  "128":  "icons/ifd-logo-128.png"
+              },
+    "browser_specific_settings":  {
+                                      "gecko":  {
+                                                    "id":  "ifd-cloud-drive-helper@ifd",
+                                                    "strict_min_version":  "140.0",
+                                                    "data_collection_permissions":  {
+                                                                                        "required":  [
+                                                                                                         "websiteContent",
+                                                                                                         "websiteActivity"
+                                                                                                     ],
+                                                                                        "optional":  [
+                                                                                                         "authenticationInfo"
+                                                                                                     ]
+                                                                                    }
+                                                },
+                                      "gecko_android":  {
+                                                            "strict_min_version":  "142.0"
+                                                        }
+                                  },
+    "permissions":  [
+                        "downloads",
+                        "storage",
+                        "contextMenus",
+                        "cookies",
+                        "webRequest",
+                        "tabs",
+                        "<all_urls>"
+                    ],
+    "background":  {
+                       "scripts":  [
+                                       "ifd-storage-bridge.js",
+                                       "cloud-hosts.js",
+                                       "background.js"
+                                   ],
+                       "persistent":  true
+                   },
+    "options_ui":  {
+                       "page":  "options.html",
+                       "open_in_tab":  true
+                   },
+    "browser_action":  {
+                           "default_title":  "__MSG_extName__",
+                           "default_icon":  {
+                                                "16":  "icons/ifd-logo-16.png",
+                                                "32":  "icons/ifd-logo-32.png"
+                                            }
+                       },
+    "content_scripts":  [
+                            {
+                                "matches":  [
+                                                "*://*/*"
+                                            ],
+                                "js":  [
+                                           "cloud-hosts.js",
+                                           "content-download-hint.js"
+                                       ],
+                                "run_at":  "document_start",
+                                "all_frames":  true
+                            }
+                        ]
+}
